@@ -63,6 +63,7 @@ interface SanitizedElementOptions {
   password?: boolean;
   placeholder?: string;
   preSelectedNetworks?: string;
+  preventScrollOnFocus?: boolean;
   readOnly?: boolean;
   skipLuhnValidation?: boolean;
   style?: ElementStyle;
@@ -103,6 +104,7 @@ type CustomizableElementOptions = Pick<
   | 'disabled'
   | 'enableCopy'
   | 'inputMode'
+  | 'preventScrollOnFocus'
   | 'readOnly'
   | 'skipLuhnValidation'
   | 'style'
@@ -118,6 +120,7 @@ type CardCustomizableElementOptions = Pick<
   | 'disabled'
   | 'enableCopy'
   | 'inputMode'
+  | 'preventScrollOnFocus'
   | 'readOnly'
   | 'skipLuhnValidation'
   | 'style'

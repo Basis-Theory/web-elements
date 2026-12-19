@@ -1,6 +1,6 @@
 {
   "name": "@basis-theory/web-elements",
-  "version": "2.18.1",
+  "version": "2.19.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/basis-theory/web-elements.git"
@@ -77,7 +77,7 @@
   "devDependencies": {
     "@parcel/packager-ts": "2.14.2",
     "@parcel/transformer-typescript-types": "2.14.2",
-    "@size-limit/preset-small-lib": "^11.1.6",
+    "@size-limit/preset-small-lib": "^11.2.0",
     "parcel": "^2.14.2",
     "ts-jest": "^29.2.5"
   }

@@ -1,2 +1,2 @@
 // Auto-generated version file
-export const version = '2.20.3';
+export const version = '2.20.4';
